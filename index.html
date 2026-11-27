@@ -19,6 +19,8 @@
       color: #334155;
       letter-spacing: 0.01em;
     }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-amber-200 selection:text-slate-900">
@@ -71,8 +73,10 @@
         </div>
         <a href="tours.html" class="inline-flex items-center text-sm font-semibold text-amber-600 hover:text-amber-700 transition">查看全部行程 →</a>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
-        
+      <div class="relative">
+        <button type="button" id="tours-prev" aria-label="上一個行程" class="hidden md:hidden absolute -left-2 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/95 border border-slate-200 shadow-md text-slate-700 hover:text-amber-600 items-center justify-center text-xl font-bold">‹</button>
+        <div id="tours-slider" class="flex md:grid md:grid-cols-3 gap-5 md:gap-7 overflow-x-auto md:overflow-visible snap-x snap-mandatory scroll-smooth no-scrollbar pb-2">
+          <div class="w-[86%] sm:w-[65%] md:w-auto shrink-0 snap-center flex [&>a]:w-full">
   <a href="tours/huadong-2d-all-inclusive.html" class="group bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-lg hover:border-amber-300 hover:-translate-y-0.5 transition-all duration-300 flex flex-col">
     <div class="aspect-[16/10] bg-slate-100 overflow-hidden relative">
       <img src="images/img_1795791241821_494.webp" alt="【花蓮出發】花東 2 天 1 夜全包團｜五星鹿鳴溫泉酒店＆在地茶餐" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
@@ -88,7 +92,7 @@
         <span class="text-xs font-semibold text-slate-500 group-hover:text-amber-600 transition">查看詳情 →</span>
       </div>
     </div>
-  </a>
+  </a></div><div class="w-[86%] sm:w-[65%] md:w-auto shrink-0 snap-center flex [&>a]:w-full">
   <a href="tours/hualien-hotspring-3days-tour.html" class="group bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-lg hover:border-amber-300 hover:-translate-y-0.5 transition-all duration-300 flex flex-col">
     <div class="aspect-[16/10] bg-slate-100 overflow-hidden relative">
       <img src="images/img_1795783291133_317.webp" alt="花蓮雙五星溫泉 3 日遊｜瑞穗天合 × 太魯閣晶英悠閒假期" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
@@ -104,7 +108,9 @@
         <span class="text-xs font-semibold text-slate-500 group-hover:text-amber-600 transition">查看詳情 →</span>
       </div>
     </div>
-  </a>
+  </a></div>
+        </div>
+        <button type="button" id="tours-next" aria-label="下一個行程" class="hidden md:hidden absolute -right-2 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/95 border border-slate-200 shadow-md text-slate-700 hover:text-amber-600 items-center justify-center text-xl font-bold">›</button>
       </div>
     </div>
   </section>
@@ -119,8 +125,10 @@
         </div>
         <a href="blog.html" class="inline-flex items-center text-sm font-semibold text-amber-600 hover:text-amber-700 transition">閱讀更多文章 →</a>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
-        
+      <div class="relative">
+        <button type="button" id="blog-prev" aria-label="上一篇文章" class="hidden md:hidden absolute -left-2 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/95 border border-slate-200 shadow-md text-slate-700 hover:text-amber-600 items-center justify-center text-xl font-bold">‹</button>
+        <div id="blog-slider" class="flex md:grid md:grid-cols-3 gap-5 md:gap-7 overflow-x-auto md:overflow-visible snap-x snap-mandatory scroll-smooth no-scrollbar pb-2">
+          <div class="w-[86%] sm:w-[65%] md:w-auto shrink-0 snap-center flex [&>a]:w-full">
   <a href="blog/penghu-island-vlog.html" class="group bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-lg hover:border-amber-300 hover:-translate-y-0.5 transition-all duration-300 flex flex-col">
     <div class="aspect-[16/10] bg-slate-100 overflow-hidden relative">
       <img src="images/img_1795783374766_669.webp" alt="出發去澎湖看海啦！南海跳島、篤行十村與二崁古厝景點筆記" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
@@ -136,7 +144,9 @@
         <span class="text-xs font-semibold text-amber-600 group-hover:text-amber-700 transition">閱讀全文 →</span>
       </div>
     </div>
-  </a>
+  </a></div>
+        </div>
+        <button type="button" id="blog-next" aria-label="下一篇文章" class="hidden md:hidden absolute -right-2 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/95 border border-slate-200 shadow-md text-slate-700 hover:text-amber-600 items-center justify-center text-xl font-bold">›</button>
       </div>
     </div>
   </section>
@@ -268,6 +278,37 @@
 
     </div>
   </section>
+  <script>
+    (function() {
+      function initSlider(sliderId, prevId, nextId) {
+        const el = document.getElementById(sliderId);
+        const prev = document.getElementById(prevId);
+        const next = document.getElementById(nextId);
+        if (!el || !prev || !next) return;
+        function updateArrows() {
+          const canScroll = el.scrollWidth > el.clientWidth + 8;
+          if (!canScroll) {
+            prev.classList.add('hidden'); prev.classList.remove('flex');
+            next.classList.add('hidden'); next.classList.remove('flex');
+            return;
+          }
+          const showPrev = el.scrollLeft > 10;
+          const showNext = el.scrollLeft + el.clientWidth < el.scrollWidth - 10;
+          prev.classList.toggle('hidden', !showPrev);
+          prev.classList.toggle('flex', showPrev);
+          next.classList.toggle('hidden', !showNext);
+          next.classList.toggle('flex', showNext);
+        }
+        prev.addEventListener('click', () => el.scrollBy({ left: -el.clientWidth * 0.88, behavior: 'smooth' }));
+        next.addEventListener('click', () => el.scrollBy({ left: el.clientWidth * 0.88, behavior: 'smooth' }));
+        el.addEventListener('scroll', updateArrows, { passive: true });
+        window.addEventListener('resize', updateArrows);
+        setTimeout(updateArrows, 100);
+      }
+      initSlider('tours-slider', 'tours-prev', 'tours-next');
+      initSlider('blog-slider', 'blog-prev', 'blog-next');
+    })();
+  </script>
   </main>
 
   <!-- Clean Footer -->
