@@ -9,54 +9,65 @@
   <meta property="og:description" content="精選旅遊行程列表" />
   
   <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
-    body { font-family: 'Noto Sans TC', sans-serif; background-color: #FFFDF8; color: #374151; }
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #FAF9F6;
+      color: #334155;
+      letter-spacing: 0.01em;
+    }
   </style>
 </head>
-<body class="min-h-screen flex flex-col antialiased">
+<body class="min-h-screen flex flex-col antialiased selection:bg-amber-200 selection:text-slate-900">
   <!-- Navbar -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-amber-100/70">
-    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-3">
-        <span class="w-9 h-9 rounded-xl bg-amber-500 text-white flex items-center justify-center font-medium text-lg shadow-sm">☀</span>
-        <div>
-          <div class="font-semibold text-gray-800 leading-none tracking-wide">艾咪兔一旅行社</div>
-          <div class="text-[11px] font-normal text-amber-600/90 tracking-wider mt-1">Ivy TouR Travel Agency</div>
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-5 h-[72px] flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3.5 group">
+        <span class="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center text-xl shadow-sm shrink-0 group-hover:bg-amber-600 transition">☀</span>
+        <div class="flex flex-col justify-center">
+          <div class="text-[17px] font-bold text-slate-900 leading-tight tracking-normal">艾咪兔一旅行社</div>
+          <div class="text-[11px] font-semibold text-amber-700 leading-tight tracking-wide mt-0.5">Ivy TouR Travel Agency</div>
         </div>
       </a>
-      <nav class="hidden md:flex items-center gap-7 text-sm font-normal text-gray-600">
+
+      <nav class="hidden md:flex items-center gap-8 text-[15px] font-medium text-slate-700">
         <a href="tours.html" class="hover:text-amber-600 transition">我們的行程</a>
         <a href="blog.html" class="hover:text-amber-600 transition">旅遊部落格</a>
         <a href="index.html#partners" class="hover:text-amber-600 transition">合作夥伴</a>
         <a href="index.html#contact" class="hover:text-amber-600 transition">聯絡資訊</a>
-        <a href="index.html#contact" class="px-5 py-2 rounded-full bg-amber-500 hover:bg-amber-600 text-white font-medium text-sm shadow-sm transition tracking-wide">聯絡我們</a>
+        <a href="index.html#contact" class="px-5 py-2.5 rounded-full bg-amber-500 hover:bg-amber-600 text-white font-semibold text-sm shadow-sm transition">聯絡我們</a>
       </nav>
-      <a href="https://line.me/R/ti/p/@opx1919i" target="_blank" class="md:hidden px-3.5 py-1.5 rounded-full bg-amber-500 text-white text-xs font-medium">LINE 諮詢</a>
+
+      <a href="https://line.me/R/ti/p/@opx1919i" target="_blank" class="md:hidden px-4 py-2 rounded-full bg-amber-500 hover:bg-amber-600 text-white text-xs font-semibold shadow-sm transition">LINE 諮詢</a>
     </div>
   </header>
 
   <main class="flex-1">
     
-  <section class="max-w-6xl mx-auto px-5 py-14">
-    <span class="text-xs font-medium text-amber-600 tracking-widest uppercase">OUR TOURS</span>
-    <h1 class="text-2xl md:text-3xl font-semibold text-gray-800 mt-1 mb-2 tracking-wide">我們的行程</h1>
-    <p class="text-sm text-gray-500 mb-10">精選各地好玩行程，點擊即可查看詳細介紹與線上預訂</p>
+  <section class="max-w-6xl mx-auto px-5 py-14 md:py-16">
+    <div class="pb-6 mb-10 border-b border-slate-200/80">
+      <span class="text-xs font-bold text-amber-600 tracking-widest uppercase">OUR TOURS</span>
+      <h1 class="text-2xl md:text-3xl font-bold text-slate-900 mt-1 mb-2">我們的行程</h1>
+      <p class="text-sm text-slate-600">精選各地好玩行程，點擊即可查看詳細介紹與線上預訂</p>
+    </div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
       
-  <a href="tours/hualien-day-tour.html" class="group bg-white rounded-2xl overflow-hidden border border-amber-100/90 shadow-sm hover:shadow-md transition flex flex-col">
-    <div class="aspect-[16/10] bg-amber-50 overflow-hidden relative">
-      <div class="w-full h-full flex items-center justify-center text-amber-500/80 font-medium">☀ 花蓮</div>
-      <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 text-amber-800 text-xs font-medium shadow-sm">花蓮 · 1日遊</span>
+  <a href="tours/hualien-hotspring-3days-tour.html" class="group bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-lg hover:border-amber-300 hover:-translate-y-0.5 transition-all duration-300 flex flex-col">
+    <div class="aspect-[16/10] bg-slate-100 overflow-hidden relative">
+      <img src="images/img_1795783291133_317.webp" alt="花蓮溫泉三天兩夜遊｜瑞穗天合｜太魯個晶英度假體驗" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+      <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-slate-800 text-xs font-semibold shadow-sm">花蓮 · 1日遊</span>
     </div>
-    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
-      <div>
-        <h3 class="font-semibold text-gray-800 group-hover:text-amber-600 transition line-clamp-2 leading-snug">花蓮山海秘境一日遊｜太魯閣天祥＆溫泉度假體驗</h3>
-        <p class="text-xs text-gray-500 mt-2 line-clamp-2 leading-relaxed font-normal">專車接送免煩惱交通，一次走訪花蓮經典山海景點與特色秘境，適合親子與好友出遊。</p>
+    <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+      <div class="space-y-2">
+        <h3 class="text-base font-bold text-slate-900 group-hover:text-amber-600 transition line-clamp-2 leading-snug">花蓮溫泉三天兩夜遊｜瑞穗天合｜太魯個晶英度假體驗</h3>
+        <p class="text-sm text-slate-600 line-clamp-2 leading-relaxed">專車接送免煩惱交通，一次走訪花蓮經典山海景點與特色秘境，適合親子與好友出遊。</p>
       </div>
-      <div class="pt-3 border-t border-amber-50 flex items-center justify-between">
-        <span class="text-amber-600 font-semibold text-base">NT$ 1,880 起</span>
-        <span class="text-xs font-medium text-gray-400 group-hover:text-amber-600 transition">查看詳情 →</span>
+      <div class="pt-3.5 border-t border-slate-100 flex items-center justify-between">
+        <span class="text-amber-600 font-bold text-lg">NT$ 1,1900 起</span>
+        <span class="text-xs font-semibold text-slate-500 group-hover:text-amber-600 transition">查看詳情 →</span>
       </div>
     </div>
   </a>
@@ -64,45 +75,45 @@
   </section>
   </main>
 
-  <!-- Compact & Balanced Footer -->
-  <footer id="about" class="bg-gray-900 text-gray-400 mt-16">
-    <div class="max-w-6xl mx-auto px-5 py-12">
-      <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-10 pb-10 border-b border-gray-800">
+  <!-- Clean Footer -->
+  <footer id="about" class="bg-slate-900 text-slate-300">
+    <div class="max-w-6xl mx-auto px-5 py-14">
+      <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-10 pb-10 border-b border-slate-800">
         <!-- Brand & About -->
-        <div class="max-w-lg space-y-3">
-          <div class="flex flex-wrap items-baseline gap-2">
-            <span class="text-lg font-semibold text-white tracking-wide">艾咪兔一旅行社</span>
-            <span class="text-xs font-normal text-amber-400/90 tracking-wider">Ivy TouR Travel Agency</span>
+        <div class="max-w-lg space-y-3.5">
+          <div class="flex flex-wrap items-baseline gap-2.5">
+            <span class="text-lg font-bold text-white tracking-normal">艾咪兔一旅行社</span>
+            <span class="text-xs font-semibold text-amber-400 tracking-wide">Ivy TouR Travel Agency</span>
           </div>
-          <p class="text-sm text-gray-400 leading-relaxed font-light">艾咪兔一旅行社（Ivy TouR）專注於打造高質感、輕鬆無壓力的旅遊體驗。無論是國內離島跳島、花蓮秘境探索，或是客製化親友包團，我們都為你妥善安排每一段旅程。</p>
-          <p class="text-xs text-amber-400/80 pt-1 tracking-wide">交觀甲第7723號 ｜ 品保協會編號：花 0040</p>
+          <p class="text-sm text-slate-400 leading-7">艾咪兔一旅行社（Ivy TouR）專注於打造高質感、輕鬆無壓力的旅遊體驗。無論是國內離島跳島、花蓮秘境探索，或是客製化親友包團，我們都為你妥善安排每一段旅程。</p>
+          <p class="text-xs font-medium text-amber-400/90 pt-1">交觀甲第7723號 ｜ 品保協會編號：花 0040</p>
         </div>
 
-        <!-- Right side: Quick Nav + Compact Social Links -->
+        <!-- Quick Nav + Social Links -->
         <div class="flex flex-col md:items-end justify-between gap-6 shrink-0">
-          <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-gray-300">
+          <div class="flex flex-wrap gap-x-7 gap-y-2.5 text-sm font-medium text-slate-200">
             <a href="tours.html" class="hover:text-amber-400 transition">我們的行程</a>
             <a href="blog.html" class="hover:text-amber-400 transition">旅遊部落格</a>
             <a href="index.html#partners" class="hover:text-amber-400 transition">合作夥伴</a>
             <a href="index.html#contact" class="hover:text-amber-400 transition">聯絡我們</a>
           </div>
           <div class="flex flex-wrap items-center gap-2.5">
-            <span class="text-xs text-gray-500 mr-1">追蹤我們</span>
-            <a href="https://line.me/R/ti/p/@opx1919i" target="_blank" class="px-3.5 py-1.5 rounded-full bg-gray-800 hover:bg-green-600 text-gray-200 hover:text-white text-xs font-medium transition">官方 LINE</a>
-            <a href="https://www.instagram.com/" target="_blank" class="px-3.5 py-1.5 rounded-full bg-gray-800 hover:bg-pink-600 text-gray-200 hover:text-white text-xs font-medium transition">Instagram</a>
-            <a href="https://www.threads.net/" target="_blank" class="px-3.5 py-1.5 rounded-full bg-gray-800 hover:bg-gray-700 text-gray-200 hover:text-white text-xs font-medium transition">Threads</a>
+            <span class="text-xs font-medium text-slate-400 mr-1">追蹤我們</span>
+            <a href="https://line.me/R/ti/p/@opx1919i" target="_blank" class="px-3.5 py-1.5 rounded-full bg-slate-800 hover:bg-green-600 text-slate-200 hover:text-white text-xs font-semibold transition">官方 LINE</a>
+            <a href="https://www.instagram.com/ivytour_hualien" target="_blank" class="px-3.5 py-1.5 rounded-full bg-slate-800 hover:bg-pink-600 text-slate-200 hover:text-white text-xs font-semibold transition">Instagram</a>
+            <a href="https://www.threads.net/@ivytour_hualien" target="_blank" class="px-3.5 py-1.5 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white text-xs font-semibold transition">Threads</a>
           </div>
         </div>
       </div>
 
-      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-500">
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
         <span>© 2026 艾咪兔一旅行社 Ivy TouR Travel Agency. All rights reserved.</span>
-        <span>客服專線：03-8462011</span>
+        <span class="font-medium text-slate-300">客服專線：03-8462011</span>
       </div>
     </div>
   </footer>
 
   <!-- Floating LINE Button -->
-  <a href="https://line.me/R/ti/p/@opx1919i" target="_blank" class="fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-full bg-green-500 hover:bg-green-600 text-white font-medium text-sm shadow-lg flex items-center gap-2 transition hover:scale-105">💬 LINE 專人諮詢</a>
+  <a href="https://line.me/R/ti/p/@opx1919i" target="_blank" class="fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-full bg-green-600 hover:bg-green-700 text-white font-semibold text-sm shadow-lg flex items-center gap-2 transition hover:-translate-y-0.5">💬 LINE 專人諮詢</a>
 </body>
 </html>

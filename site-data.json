@@ -5,12 +5,12 @@
     "siteUrl": "https://ivytour.vercel.app",
     "heroTitle": "帶你探索台灣與世界最美的風景",
     "heroSubtitle": "精選海島跳島、花蓮深度遊與客製化行程，不用自己做功課就能輕鬆出發！",
-    "heroImage": "",
+    "heroImage": "img_1795783113668_105.webp",
     "about": "艾咪兔一旅行社（Ivy TouR）專注於打造高質感、輕鬆無壓力的旅遊體驗。無論是國內離島跳島、花蓮秘境探索，或是客製化親友包團，我們都為你妥善安排每一段旅程。",
     "lineId": "@opx1919i",
     "lineUrl": "https://line.me/R/ti/p/@opx1919i",
-    "igUrl": "https://www.instagram.com/",
-    "threadsUrl": "https://www.threads.net/",
+    "igUrl": "https://www.instagram.com/ivytour_hualien",
+    "threadsUrl": "https://www.threads.net/@ivytour_hualien",
     "phone": "03-8462011",
     "hours": "週一至週五 09:00 - 18:00",
     "address": "花蓮縣花蓮市富裕二街29號",
@@ -20,14 +20,14 @@
   },
   "tours": [
     {
-      "id": "hualien-day-tour",
-      "title": "花蓮山海秘境一日遊｜太魯閣天祥＆溫泉度假體驗",
+      "id": "hualien-hotspring-3days-tour",
+      "title": "花蓮溫泉三天兩夜遊｜瑞穗天合｜太魯個晶英度假體驗",
       "region": "花蓮",
       "duration": "1日遊",
-      "price": "NT$ 1,880 起",
+      "price": "NT$ 1,1900 起",
       "summary": "專車接送免煩惱交通，一次走訪花蓮經典山海景點與特色秘境，適合親子與好友出遊。",
       "bookingUrl": "https://ivytour.rezio.shop/",
-      "coverImage": "",
+      "coverImage": "img_1795783291133_317.webp",
       "highlights": "專車接送，輕鬆暢遊花蓮熱門景點\n在地專業導覽，深入體驗東台灣風情\n彈性行程安排，拍照打卡不趕路",
       "description": "想玩花蓮卻不想自己開車找路嗎？這趟精選一日遊帶你輕鬆走訪山海美景，沿途停靠人氣拍照點與在地特色美食，把最棒的假期留給風景與同行夥伴。"
     }
@@ -39,7 +39,7 @@
       "category": "澎湖",
       "date": "2026-11-27",
       "summary": "從七美雙心石滬、望安天台山到百年二崁聚落，這趟澎湖海島之旅每一幕都超療癒！",
-      "coverImage": "img_1795780812926_33.webp",
+      "coverImage": "",
       "blocks": [
         {
           "type": "p",
@@ -54,9 +54,12 @@
           "content": "搭船出海吹海風看玄武岩，登上七美俯瞰超清澈的雙心石滬，接著到望安天台山漫步草原木棧道，居高臨下欣賞開闊海灣，還能到綠蠵龜觀光保育中心看超萌海龜悠游。"
         },
         {
-          "type": "img",
-          "imageId": "img_1795780852954_168.webp",
-          "caption": ""
+          "type": "h2",
+          "content": "2. 篤行十村、中央老街與二崁聚落"
+        },
+        {
+          "type": "p",
+          "content": "回到本島一定要走訪全台最古老的眷村「篤行十村」與張雨生故事館，再到中央老街看百年四眼井。最後推薦留一個下午給二崁傳統聚落，藍天配咾咕石古厝與彩色老花磚牆，隨手拍都超有味道！"
         }
       ]
     }
