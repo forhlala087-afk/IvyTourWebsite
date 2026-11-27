@@ -59,6 +59,16 @@
           "name": "租車自駕遊",
           "price": "NT$ 1,0080 起/每人",
           "bookingUrl": "https://ivytour.rezio.shop/zh-TW/product/LZCQPF/order?step=1"
+        },
+        {
+          "name": "專屬包車遊",
+          "price": "NT$ 1,1680 起/每人",
+          "bookingUrl": "https://ivytour.rezio.shop/zh-TW/product/F8DXE3/order?step=1"
+        },
+        {
+          "name": "熱血機車遊",
+          "price": "NT$ 9780 起/每人",
+          "bookingUrl": "https://ivytour.rezio.shop/zh-TW/product/QO6WFE/order?step=1"
         }
       ]
     }
