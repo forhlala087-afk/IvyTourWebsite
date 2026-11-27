@@ -71,6 +71,40 @@
           "bookingUrl": "https://ivytour.rezio.shop/zh-TW/product/QO6WFE/order?step=1"
         }
       ]
+    },
+    {
+      "id": "hualien-resort-3d",
+      "title": "花蓮山海雙渡假村 3 日漫遊｜理想大地 × 遠雄悅來大飯店",
+      "region": "花蓮",
+      "duration": "3天2夜",
+      "price": "NT$ 1,500 起",
+      "summary": "結合歐風運河渡假村與無敵太平洋海景飯店，無論親子出遊或好友放空都能輕鬆享受。",
+      "bookingUrl": "https://ivytour.rezio.shop/",
+      "coverImage": "img_1795794380024_770.webp",
+      "highlights": "雙享「理想大地渡假飯店」運河風光與「遠雄悅來」太平洋海景\n自由選擇遊覽車、包車、自駕或機車方案，怎麼玩都順手\n行程節奏悠閒不趕路，適合情侶、親子與親友同遊",
+      "description": "同時收藏歐風運河與太平洋海景！一晚入住「理想大地」搭船遊運河，一晚入住「遠雄悅來」俯瞰山海夜景，親子與好友出遊都適合。\n\n提供四種交通方案任選，點擊右側切換方案即可查看對應報價：\n• 遊覽車團體行（專車接送最輕鬆）\n• 專屬包車遊（不併團最彈性）\n• 租車自駕遊 ／ 熱血機車遊（自由掌控節奏）",
+      "plans": [
+        {
+          "name": "遊覽車團體行",
+          "price": "NT$ 9,500 起/每人",
+          "bookingUrl": "https://ivytour.rezio.shop/zh-TW/product/3PHKWP/order?step=1"
+        },
+        {
+          "name": "專屬包車遊",
+          "price": "NT$ 9,380 起/每人",
+          "bookingUrl": "https://ivytour.rezio.shop/zh-TW/product/KKWWGM/order?step=1"
+        },
+        {
+          "name": "租車自駕遊",
+          "price": "NT$ 7,780 起/每人",
+          "bookingUrl": "https://ivytour.rezio.shop/zh-TW/product/JUB7UU/order?step=1"
+        },
+        {
+          "name": "熱血機車遊",
+          "price": "NT$ 7,480 起/每人",
+          "bookingUrl": "https://ivytour.rezio.shop/zh-TW/product/XXGSW2/order?step=1"
+        }
+      ]
     }
   ],
   "posts": [
