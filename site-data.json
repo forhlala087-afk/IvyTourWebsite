@@ -5,12 +5,12 @@
     "siteUrl": "https://ivytour.vercel.app",
     "heroTitle": "帶你探索台灣與世界最美的風景",
     "heroSubtitle": "精選海島跳島、花蓮深度遊與客製化行程，不用自己做功課就能輕鬆出發！",
-    "heroImage": "img_1795777501431_721.webp",
+    "heroImage": "",
     "about": "艾咪兔一旅行社（Ivy TouR）專注於打造高質感、輕鬆無壓力的旅遊體驗。無論是國內離島跳島、花蓮秘境探索，或是客製化親友包團，我們都為你妥善安排每一段旅程。",
     "lineId": "@opx1919i",
     "lineUrl": "https://line.me/R/ti/p/@opx1919i",
-    "igUrl": "https://www.instagram.com/ivytour_hualien",
-    "threadsUrl": "https://www.threads.com/ivytour_hualien",
+    "igUrl": "https://www.instagram.com/",
+    "threadsUrl": "https://www.threads.net/",
     "phone": "03-8462011",
     "hours": "週一至週五 09:00 - 18:00",
     "address": "花蓮縣花蓮市富裕二街29號",
@@ -39,7 +39,7 @@
       "category": "澎湖",
       "date": "2026-11-27",
       "summary": "從七美雙心石滬、望安天台山到百年二崁聚落，這趟澎湖海島之旅每一幕都超療癒！",
-      "coverImage": "",
+      "coverImage": "img_1795780812926_33.webp",
       "blocks": [
         {
           "type": "p",
@@ -55,7 +55,7 @@
         },
         {
           "type": "img",
-          "imageId": "img_1795778027681_820.webp",
+          "imageId": "img_1795780852954_168.webp",
           "caption": ""
         }
       ]
