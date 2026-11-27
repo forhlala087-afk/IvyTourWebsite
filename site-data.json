@@ -48,7 +48,19 @@
       "bookingUrl": "https://ivytour.rezio.shop/zh-TW/product/115100101/order?step=1&salesOption=fd393270-cdc9-11f1-81f7-d115711a5ee6",
       "coverImage": "img_1795783291133_317.webp",
       "highlights": "入住超五星級「瑞穗天合國際觀光酒店」與「太魯閣晶英酒店」\n提供團體行、專屬包車、租車自駕、熱血機車四種彈性方案\n專人妥善安排住宿與動線，把假期留給泡湯與山海美景",
-      "description": "一次住進「瑞穗天合」與「太魯閣晶英」兩大頂級溫泉飯店，白天漫遊山海、晚上享受黃金湯泉與星級設施，徹底放空不必趕行程。\n\n提供四種交通方案任選：\n• 遊覽車團體行（輕鬆跟團）\n• 專屬包車遊（不併團最彈性）\n• 租車自駕遊 ／ 熱血機車遊（自由掌控節奏）\n\n若有客製化需求也歡迎直接加官方 LINE 聊聊！"
+      "description": "一次住進「瑞穗天合」與「太魯閣晶英」兩大頂級溫泉飯店，白天漫遊山海、晚上享受黃金湯泉與星級設施，徹底放空不必趕行程。\n\n提供四種交通方案任選：\n• 遊覽車團體行（輕鬆跟團）\n• 專屬包車遊（不併團最彈性）\n• 租車自駕遊 ／ 熱血機車遊（自由掌控節奏）\n\n若有客製化需求也歡迎直接加官方 LINE 聊聊！",
+      "plans": [
+        {
+          "name": "遊覽車團體行",
+          "price": "NT$ 11,900 起/每人",
+          "bookingUrl": "https://ivytour.rezio.shop/zh-TW/product/115100101/order?step=1&salesOption=fd393270-cdc9-11f1-81f7-d115711a5ee6"
+        },
+        {
+          "name": "租車自駕遊",
+          "price": "NT$ 1,0080 起/每人",
+          "bookingUrl": "https://ivytour.rezio.shop/zh-TW/product/LZCQPF/order?step=1"
+        }
+      ]
     }
   ],
   "posts": [
