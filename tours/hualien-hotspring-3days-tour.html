@@ -131,6 +131,10 @@
           </div>
       </aside>
     </div>
+
+    
+
+    
   </article>
   <script>
     function selectTourPlan(btn) {
@@ -140,6 +144,12 @@
       btn.className = 'plan-opt-btn w-full text-left px-3.5 py-2.5 rounded-xl text-sm transition flex items-center justify-between gap-2 border-2 border-amber-500 bg-amber-50/70 text-amber-900 font-bold';
       document.getElementById('plan-price').textContent = btn.dataset.price || '';
       document.getElementById('plan-book-btn').href = btn.dataset.url || '#';
+    }
+    function toggleItinMap(id, btn) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      var isHidden = el.classList.toggle('hidden');
+      btn.textContent = isHidden ? '🗺️ 展開地圖' : '🗺️ 收起地圖';
     }
   </script>
   </main>
