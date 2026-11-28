@@ -78,9 +78,9 @@
 • 租車自駕遊 ／ 熱血機車遊（自由掌控節奏）</div>
         </div>
       </div>
-      <aside class="lg:col-span-4">
+      <aside class="lg:col-span-4 space-y-6">
         
-          <div class="sticky top-24 bg-white rounded-2xl border border-slate-200/90 p-6 shadow-sm space-y-5">
+          <div class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-sm space-y-5">
             <div>
               <div class="text-xs font-semibold text-slate-500 mb-2.5">方案類型</div>
               <div class="space-y-2">
@@ -129,37 +129,40 @@
               <a href="https://line.me/R/ti/p/@opx1919i" target="_blank" class="block w-full text-center py-3 rounded-xl border border-green-600 text-green-700 hover:bg-green-50 font-semibold text-sm transition">💬 加 LINE 詢問詳情</a>
             </div>
           </div>
+
+        <!-- 模擬 AI 行程快問快答 -->
+        <section class="lg:sticky lg:top-24 bg-white rounded-2xl border border-slate-200/90 shadow-sm overflow-hidden">
+          <div class="px-4 py-3 bg-slate-900 text-white flex items-center gap-2.5">
+            <span class="w-7 h-7 rounded-full bg-amber-500 flex items-center justify-center text-sm shrink-0">🤖</span>
+            <div>
+              <div class="text-sm font-bold leading-tight">行程快問快答小幫手</div>
+              <div class="text-[11px] text-slate-300">點選問題立即整理重點</div>
+            </div>
+          </div>
+          <div id="qa-chat-box" class="p-4 space-y-3 bg-[#FAF9F6] max-h-64 overflow-y-auto text-sm">
+            <div class="flex items-start gap-2">
+              <span class="w-6 h-6 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center text-xs shrink-0 mt-0.5">🤖</span>
+              <div class="bg-white border border-slate-200/80 rounded-2xl rounded-tl-none px-3.5 py-2 text-slate-700 text-xs leading-relaxed shadow-sm">
+                哈囉！想快速了解這趟行程嗎？直接點選下方的問題按鈕 👇
+              </div>
+            </div>
+          </div>
+          <div class="p-3 bg-white border-t border-slate-100 flex flex-wrap gap-1.5">
+            
+              <button type="button" onclick="askTourQa(0)" class="px-3 py-1.5 rounded-full border border-amber-200 bg-amber-50/70 hover:bg-amber-100 text-amber-900 text-xs font-semibold transition text-left">✨ 簡單介紹這套行程？</button>
+            
+              <button type="button" onclick="askTourQa(1)" class="px-3 py-1.5 rounded-full border border-amber-200 bg-amber-50/70 hover:bg-amber-100 text-amber-900 text-xs font-semibold transition text-left">💰 開團日期與價格如何？</button>
+            
+              <button type="button" onclick="askTourQa(2)" class="px-3 py-1.5 rounded-full border border-amber-200 bg-amber-50/70 hover:bg-amber-100 text-amber-900 text-xs font-semibold transition text-left">📍 會經過哪些特色景點？</button>
+            
+              <button type="button" onclick="askTourQa(3)" class="px-3 py-1.5 rounded-full border border-amber-200 bg-amber-50/70 hover:bg-amber-100 text-amber-900 text-xs font-semibold transition text-left">⚠️ 有哪些注意事項？</button>
+            
+              <button type="button" onclick="askTourQa(4)" class="px-3 py-1.5 rounded-full border border-amber-200 bg-amber-50/70 hover:bg-amber-100 text-amber-900 text-xs font-semibold transition text-left">💬 特殊需求 / 聯絡真人客服</button>
+            
+          </div>
+        </section>
       </aside>
     </div>
-
-    <!-- 模擬 AI 行程快問快答 -->
-    <section class="mt-10 bg-white rounded-2xl border border-slate-200/90 shadow-sm overflow-hidden">
-      <div class="px-5 py-3.5 bg-slate-900 text-white flex items-center justify-between">
-        <div class="flex items-center gap-2.5">
-          <span class="w-7 h-7 rounded-full bg-amber-500 flex items-center justify-center text-sm">🤖</span>
-          <div>
-            <div class="text-sm font-bold leading-tight">行程快問快答小幫手</div>
-            <div class="text-[11px] text-slate-300">點選下方常見問題，立即為您整理重點</div>
-          </div>
-        </div>
-      </div>
-      <div id="qa-chat-box" class="p-4 sm:p-5 space-y-3 bg-[#FAF9F6] max-h-80 overflow-y-auto text-sm">
-        <div class="flex items-start gap-2.5">
-          <span class="w-7 h-7 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center text-xs shrink-0 mt-0.5">🤖</span>
-          <div class="bg-white border border-slate-200/80 rounded-2xl rounded-tl-none px-4 py-2.5 text-slate-700 leading-relaxed shadow-sm">
-            哈囉！想快速了解這趟行程嗎？直接點選下方的問題按鈕，我馬上幫您整理重點 👇
-          </div>
-        </div>
-      </div>
-      <div class="p-3.5 sm:p-4 bg-white border-t border-slate-100 flex flex-wrap gap-2">
-        <button type="button" onclick="askTourQa('intro')" class="px-3.5 py-1.5 rounded-full border border-amber-200 bg-amber-50/70 hover:bg-amber-100 text-amber-900 text-xs font-semibold transition">✨ 簡單介紹這套行程？</button>
-        <button type="button" onclick="askTourQa('price')" class="px-3.5 py-1.5 rounded-full border border-amber-200 bg-amber-50/70 hover:bg-amber-100 text-amber-900 text-xs font-semibold transition">💰 開團日期與價格如何？</button>
-        <button type="button" onclick="askTourQa('spots')" class="px-3.5 py-1.5 rounded-full border border-amber-200 bg-amber-50/70 hover:bg-amber-100 text-amber-900 text-xs font-semibold transition">📍 會經過哪些特色景點？</button>
-        <button type="button" onclick="askTourQa('notes')" class="px-3.5 py-1.5 rounded-full border border-amber-200 bg-amber-50/70 hover:bg-amber-100 text-amber-900 text-xs font-semibold transition">⚠️ 有哪些注意事項？</button>
-        <button type="button" onclick="askTourQa('custom')" class="px-3.5 py-1.5 rounded-full border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 text-xs font-semibold transition">💬 特殊需求 / 聯絡真人客服</button>
-      </div>
-    </section>
-
     
 
     
@@ -179,7 +182,7 @@
       var isHidden = el.classList.toggle('hidden');
       btn.textContent = isHidden ? '🗺️ 展開地圖' : '🗺️ 收起地圖';
     }
-    var TOUR_QA_DATA = {"intro":{"q":"簡單介紹這套行程？","a":"結合歐風運河渡假村與無敵太平洋海景飯店，無論親子出遊或好友放空都能輕鬆享受。<br><br><b>✨ 行程亮點：<\/b><br>• 雙享「理想大地渡假飯店」運河風光與「遠雄悅來」太平洋海景<br>• 自由選擇遊覽車、包車、自駕或機車方案，怎麼玩都順手<br>• 行程節奏悠閒不趕路，適合情侶、親子與親友同遊"},"price":{"q":"開團日期與價格如何？","a":"目前提供以下方案參考價格：<br>• 遊覽車團體行：NT$ 9,500 起/每人<br>• 專屬包車遊：NT$ 9,380 起/每人<br>• 租車自駕遊：NT$ 7,780 起/每人<br>• 熱血機車遊：NT$ 7,480 起/每人<br><br>※ 實際開團日期與付款金額，請點擊上方「立即線上預訂」查看最新梯次。"},"spots":{"q":"會經過哪些特色景點？","a":"本行程主打亮點包含：<br>• 雙享「理想大地渡假飯店」運河風光與「遠雄悅來」太平洋海景<br>• 自由選擇遊覽車、包車、自駕或機車方案，怎麼玩都順手<br>• 行程節奏悠閒不趕路，適合情侶、親子與親友同遊"},"notes":{"q":"有哪些注意事項？","a":"• 若有不佔位兒童、加床或其他特殊報價需求，請透過表單或官方 LINE 聯繫專人。"},"custom":{"q":"特殊需求 / 聯絡真人客服","a":"沒問題！如果有包團、客製化路線或特殊報價需求，歡迎直接點擊右下角「LINE」加好友，或回到 <a href=\"../index.html#contact\" class=\"text-amber-700 font-semibold underline\">線上諮詢表單<\/a> 留言，專人會盡快回覆您！"}};
+    var TOUR_QA_DATA = [{"q":"✨ 簡單介紹這套行程？","a":"結合歐風運河渡假村與無敵太平洋海景飯店，無論親子出遊或好友放空都能輕鬆享受。<br><br>✨ 行程亮點：<br>• 雙享「理想大地渡假飯店」運河風光與「遠雄悅來」太平洋海景<br>• 自由選擇遊覽車、包車、自駕或機車方案，怎麼玩都順手<br>• 行程節奏悠閒不趕路，適合情侶、親子與親友同遊"},{"q":"💰 開團日期與價格如何？","a":"目前提供以下方案參考價格：<br>• 遊覽車團體行：NT$ 9,500 起/每人<br>• 專屬包車遊：NT$ 9,380 起/每人<br>• 租車自駕遊：NT$ 7,780 起/每人<br>• 熱血機車遊：NT$ 7,480 起/每人<br><br>※ 實際開團日期與付款金額，請點擊上方「立即線上預訂」查看最新梯次。"},{"q":"📍 會經過哪些特色景點？","a":"本行程主打亮點包含：<br>• 雙享「理想大地渡假飯店」運河風光與「遠雄悅來」太平洋海景<br>• 自由選擇遊覽車、包車、自駕或機車方案，怎麼玩都順手<br>• 行程節奏悠閒不趕路，適合情侶、親子與親友同遊"},{"q":"⚠️ 有哪些注意事項？","a":"• 若有不佔位兒童、加床或其他特殊報價需求，請透過表單或官方 LINE 聯繫專人。"},{"q":"💬 特殊需求 / 聯絡真人客服","a":"沒問題！如果有包團、客製化路線或特殊報價需求，歡迎直接點擊右下角「LINE」加好友，或回到首頁「線上諮詢表單」留言，專人會盡快回覆您！"}];
 
     function askTourQa(key) {
       var item = TOUR_QA_DATA[key];
