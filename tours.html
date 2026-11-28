@@ -23,13 +23,13 @@
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
 </head>
-<body class="min-h-screen flex flex-col antialiased selection:bg-amber-200 selection:text-slate-900">
+<body class="min-h-screen flex flex-col antialiased overflow-x-hidden break-words selection:bg-amber-200 selection:text-slate-900">
   <!-- Navbar -->
   <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
-    <div class="max-w-6xl mx-auto px-5 h-[72px] flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-3.5 group">
+    <div class="max-w-6xl mx-auto px-5 min-h-[72px] py-2.5 flex items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center gap-3 group min-w-0">
         <span class="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center text-xl shadow-sm shrink-0 group-hover:bg-amber-600 transition">☀</span>
-        <div class="flex flex-col justify-center">
+        <div class="flex flex-col justify-center min-w-0">
           <div class="text-[17px] font-bold text-slate-900 leading-tight tracking-normal">艾咪兔一旅行社</div>
           <div class="text-[11px] font-semibold text-amber-700 leading-tight tracking-wide mt-0.5">Ivy Tour Travel Agency</div>
         </div>
@@ -43,7 +43,7 @@
         <a href="index.html#contact" class="px-5 py-2.5 rounded-full bg-amber-500 hover:bg-amber-600 text-white font-semibold text-sm shadow-sm transition">聯絡我們</a>
       </nav>
 
-      <a href="https://line.me/R/ti/p/@opx1919i" target="_blank" class="md:hidden px-4 py-2 rounded-full bg-amber-500 hover:bg-amber-600 text-white text-xs font-semibold shadow-sm transition">LINE 諮詢</a>
+      <a href="https://line.me/R/ti/p/@opx1919i" target="_blank" class="md:hidden shrink-0 whitespace-nowrap px-3.5 py-2 rounded-full bg-amber-500 hover:bg-amber-600 text-white text-xs font-semibold shadow-sm transition">LINE 諮詢</a>
     </div>
   </header>
 
@@ -67,7 +67,7 @@
         <h3 class="text-base font-bold text-slate-900 group-hover:text-amber-600 transition line-clamp-2 leading-snug">【花蓮出發】花東 2 天 1 夜全包團｜五星鹿鳴溫泉酒店</h3>
         <p class="text-sm text-slate-600 line-clamp-2 leading-relaxed">整趟車資與餐食一價全含！入住鹿鳴溫泉酒店</p>
       </div>
-      <div class="pt-3.5 border-t border-slate-100 flex items-center justify-between">
+      <div class="pt-3.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
         <span class="text-amber-600 font-bold text-lg">NT$ 2,999 起/每人</span>
         <span class="text-xs font-semibold text-slate-500 group-hover:text-amber-600 transition">查看詳情 →</span>
       </div>
@@ -83,7 +83,7 @@
         <h3 class="text-base font-bold text-slate-900 group-hover:text-amber-600 transition line-clamp-2 leading-snug">花蓮雙五星溫泉 3 日遊｜瑞穗天合 × 太魯閣晶英悠閒假期</h3>
         <p class="text-sm text-slate-600 line-clamp-2 leading-relaxed">一次住進花蓮最夢幻的兩大頂級渡假飯店，提供遊覽車團體、專屬包車、自駕與機車四種玩法任選。</p>
       </div>
-      <div class="pt-3.5 border-t border-slate-100 flex items-center justify-between">
+      <div class="pt-3.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
         <span class="text-amber-600 font-bold text-lg">NT$ 11,900 起/每人</span>
         <span class="text-xs font-semibold text-slate-500 group-hover:text-amber-600 transition">查看詳情 →</span>
       </div>
@@ -99,7 +99,7 @@
         <h3 class="text-base font-bold text-slate-900 group-hover:text-amber-600 transition line-clamp-2 leading-snug">花蓮山海雙渡假村 3 日漫遊｜理想大地 × 遠雄悅來大飯店</h3>
         <p class="text-sm text-slate-600 line-clamp-2 leading-relaxed">結合歐風運河渡假村與無敵太平洋海景飯店，無論親子出遊或好友放空都能輕鬆享受。</p>
       </div>
-      <div class="pt-3.5 border-t border-slate-100 flex items-center justify-between">
+      <div class="pt-3.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
         <span class="text-amber-600 font-bold text-lg">NT$ 9,500 起/每人</span>
         <span class="text-xs font-semibold text-slate-500 group-hover:text-amber-600 transition">查看詳情 →</span>
       </div>
