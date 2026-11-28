@@ -105,193 +105,215 @@
 
     
       <section class="mt-12 pt-10 border-t border-slate-200/80">
-        <div class="mb-6">
+        <div class="mb-7">
           <span class="text-xs font-bold text-amber-600 tracking-widest uppercase">ITINERARY</span>
           <h2 class="text-xl md:text-2xl font-bold text-slate-900 mt-1">🗓️ 行程表</h2>
         </div>
-        <div class="space-y-6 relative before:hidden sm:before:block before:absolute before:left-[15px] before:top-3 before:bottom-3 before:w-0.5 before:bg-amber-200">
+        <div class="space-y-8">
           
-            <div class="relative sm:pl-11">
-              <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">1</div>
-              <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">Day 1 · 07:45</span>
-                  <h3 class="text-base md:text-lg font-bold text-slate-900">花蓮火車站後站集合出發</h3>
-                </div>
-                <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834040161_493.webp" alt="花蓮火車站後站集合出發" class="w-full aspect-[16/10] object-cover" /></div>
+            <div class="bg-slate-50/80 rounded-3xl p-5 md:p-7 border border-slate-200/90">
+              
+              <div class="flex items-center gap-3 mb-6 pb-3.5 border-b border-slate-200/90">
+                <span class="px-4 py-1.5 rounded-full bg-slate-900 text-white text-sm font-bold tracking-wide shadow-sm">Day 1</span>
+                <span class="text-xs font-medium text-slate-500">共 7 個行程節點</span>
+              </div>
+              <div class="space-y-5 relative before:hidden sm:before:block before:absolute before:left-[15px] before:top-3 before:bottom-3 before:w-0.5 before:bg-amber-200">
                 
-                <div class="bg-[#FAF9F6] rounded-xl p-4 border border-slate-200/80 space-y-2.5">
-                  <div class="flex flex-wrap items-center justify-between gap-2">
-                    <div class="text-sm text-slate-700">
-                      <span class="font-bold text-slate-900">📍 集合點資訊：</span>花蓮火車站後站(西出口)
-                    </div>
-                    
-                    <div class="flex items-center gap-2">
-                      <button type="button" onclick="toggleItinMap('itin-map-0', this)" class="px-3 py-1.5 rounded-lg bg-white border border-amber-300 text-amber-700 hover:bg-amber-50 text-xs font-semibold transition">🗺️ 展開地圖</button>
-                      <a href="https://www.google.com/maps/search/?api=1&query=970%20%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%9C%8B%E8%A3%95%E9%87%8C%E5%AF%8C%E8%A3%95%E4%BA%8C%E8%A1%9732%E8%99%9F" target="_blank" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-xs font-semibold transition">開啟導航 ↗</a>
+                  <div class="relative sm:pl-11">
+                    <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">1</div>
+                    <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">07:45</span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-900">花蓮火車站後站集合出發</h3>
+                      </div>
+                      <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834040161_493.webp" alt="花蓮火車站後站集合出發" class="w-full aspect-[16/10] object-cover" /></div>
+                      
+                      <div class="bg-[#FAF9F6] rounded-xl p-4 border border-slate-200/80 space-y-2.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                          <div class="text-sm text-slate-700">
+                            <span class="font-bold text-slate-900">📍 集合點資訊：</span>花蓮火車站後站(西出口)
+                          </div>
+                          
+                          <div class="flex items-center gap-2">
+                            <button type="button" onclick="toggleItinMap('itin-map-0', this)" class="px-3 py-1.5 rounded-lg bg-white border border-amber-300 text-amber-700 hover:bg-amber-50 text-xs font-semibold transition">🗺️ 展開地圖</button>
+                            <a href="https://www.google.com/maps/search/?api=1&query=970%20%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%9C%8B%E8%A3%95%E9%87%8C%E5%AF%8C%E8%A3%95%E4%BA%8C%E8%A1%9732%E8%99%9F" target="_blank" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-xs font-semibold transition">開啟導航 ↗</a>
+                          </div>
+                        </div>
+                        
+                        <div id="itin-map-0" class="hidden pt-2">
+                          <iframe class="w-full h-64 rounded-xl border border-slate-200" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=970%20%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%9C%8B%E8%A3%95%E9%87%8C%E5%AF%8C%E8%A3%95%E4%BA%8C%E8%A1%9732%E8%99%9F&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+                        </div>
+                      </div>
                     </div>
                   </div>
-                  
-                  <div id="itin-map-0" class="hidden pt-2">
-                    <iframe class="w-full h-64 rounded-xl border border-slate-200" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=970%20%E8%8A%B1%E8%93%AE%E7%B8%A3%E8%8A%B1%E8%93%AE%E5%B8%82%E5%9C%8B%E8%A3%95%E9%87%8C%E5%AF%8C%E8%A3%95%E4%BA%8C%E8%A1%9732%E8%99%9F&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+                  <div class="relative sm:pl-11">
+                    <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">2</div>
+                    <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">09:00 - 09:20</span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-900">光復糖廠（短暫休憩、品嚐經典冰品）</h3>
+                      </div>
+                      <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834157370_204.webp" alt="光復糖廠（短暫休憩、品嚐經典冰品）" class="w-full aspect-[16/10] object-cover" /></div>
+                      
+                    </div>
                   </div>
-                </div>
+                  <div class="relative sm:pl-11">
+                    <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">3</div>
+                    <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">10:30 - 11:15</span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-900">富里喵樂園（童趣造景漫步拍照）</h3>
+                      </div>
+                      <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834206601_146.webp" alt="富里喵樂園（童趣造景漫步拍照）" class="w-full aspect-[16/10] object-cover" /></div>
+                      
+                    </div>
+                  </div>
+                  <div class="relative sm:pl-11">
+                    <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">4</div>
+                    <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">12:00 - 13:30</span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-900">午餐：愛嬌姨茶餐廳（鹿野在地風味茶餐）</h3>
+                      </div>
+                      <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834441209_522.webp" alt="午餐：愛嬌姨茶餐廳（鹿野在地風味茶餐）" class="w-full aspect-[16/10] object-cover" /></div>
+                      
+                    </div>
+                  </div>
+                  <div class="relative sm:pl-11">
+                    <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">5</div>
+                    <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">14:00 - 15:30</span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-900">鹿野高台（登高遠眺縱谷開闊草原與山景）</h3>
+                      </div>
+                      <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834507715_942.webp" alt="鹿野高台（登高遠眺縱谷開闊草原與山景）" class="w-full aspect-[16/10] object-cover" /></div>
+                      
+                    </div>
+                  </div>
+                  <div class="relative sm:pl-11">
+                    <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">6</div>
+                    <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">16:00 - 17:00</span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-900">玉龍泉生態步道 ／ 二層坪水橋（秘境漫步與紅磚拱橋打卡）</h3>
+                      </div>
+                      <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834622506_559.webp" alt="玉龍泉生態步道 ／ 二層坪水橋（秘境漫步與紅磚拱橋打卡）" class="w-full aspect-[16/10] object-cover" /></div>
+                      
+                    </div>
+                  </div>
+                  <div class="relative sm:pl-11">
+                    <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">7</div>
+                    <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">18:00 ～</span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-900">入住五星「鹿鳴溫泉酒店」・享用飯店美食晚餐與美人湯設施</h3>
+                      </div>
+                      <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834660967_238.webp" alt="入住五星「鹿鳴溫泉酒店」・享用飯店美食晚餐與美人湯設施" class="w-full aspect-[16/10] object-cover" /></div>
+                      
+                    </div>
+                  </div>
               </div>
             </div>
-            <div class="relative sm:pl-11">
-              <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">2</div>
-              <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">Day 1 · 09:00 - 09:20</span>
-                  <h3 class="text-base md:text-lg font-bold text-slate-900">光復糖廠（短暫休憩、品嚐經典冰品）</h3>
-                </div>
-                <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834157370_204.webp" alt="光復糖廠（短暫休憩、品嚐經典冰品）" class="w-full aspect-[16/10] object-cover" /></div>
+          
+            <div class="bg-slate-50/80 rounded-3xl p-5 md:p-7 border border-slate-200/90">
+              
+              <div class="flex items-center gap-3 mb-6 pb-3.5 border-b border-slate-200/90">
+                <span class="px-4 py-1.5 rounded-full bg-slate-900 text-white text-sm font-bold tracking-wide shadow-sm">Day 2</span>
+                <span class="text-xs font-medium text-slate-500">共 8 個行程節點</span>
+              </div>
+              <div class="space-y-5 relative before:hidden sm:before:block before:absolute before:left-[15px] before:top-3 before:bottom-3 before:w-0.5 before:bg-amber-200">
                 
+                  <div class="relative sm:pl-11">
+                    <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">1</div>
+                    <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">06:30 ～</span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-900">飯店內享用豐盛早餐・悠閒使用館內設施</h3>
+                      </div>
+                      
+                      
+                    </div>
+                  </div>
+                  <div class="relative sm:pl-11">
+                    <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">2</div>
+                    <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">10:15 - 11:00</span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-900">關山米國學校（體驗在地稻香與好米文化）</h3>
+                      </div>
+                      <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834875913_805.webp" alt="關山米國學校（體驗在地稻香與好米文化）" class="w-full aspect-[16/10] object-cover" /></div>
+                      
+                    </div>
+                  </div>
+                  <div class="relative sm:pl-11">
+                    <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">3</div>
+                    <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">11:15 - 12:00</span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-900">金色豐收館</h3>
+                      </div>
+                      <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834931089_167.webp" alt="金色豐收館" class="w-full aspect-[16/10] object-cover" /></div>
+                      
+                    </div>
+                  </div>
+                  <div class="relative sm:pl-11">
+                    <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">4</div>
+                    <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">12:00 - 13:00</span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-900">午餐：池上牧野牧場</h3>
+                      </div>
+                      
+                      
+                    </div>
+                  </div>
+                  <div class="relative sm:pl-11">
+                    <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">5</div>
+                    <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">13:30 - 14:30</span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-900">金城武樹 ／ 伯朗大道（漫遊池上翠綠稻浪）</h3>
+                      </div>
+                      <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834992619_466.webp" alt="金城武樹 ／ 伯朗大道（漫遊池上翠綠稻浪）" class="w-full aspect-[16/10] object-cover" /></div>
+                      
+                    </div>
+                  </div>
+                  <div class="relative sm:pl-11">
+                    <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">6</div>
+                    <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">14:45 - 15:30</span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-900">池上原創豆包店（品嚐在地排隊香煎豆包）</h3>
+                      </div>
+                      
+                      
+                    </div>
+                  </div>
+                  <div class="relative sm:pl-11">
+                    <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">7</div>
+                    <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">16:30 - 16:45</span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-900">光復糖廠（回程短暫休憩）</h3>
+                      </div>
+                      <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795835063205_97.webp" alt="光復糖廠（回程短暫休憩）" class="w-full aspect-[16/10] object-cover" /></div>
+                      
+                    </div>
+                  </div>
+                  <div class="relative sm:pl-11">
+                    <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">8</div>
+                    <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
+                      <div class="flex flex-wrap items-center gap-2.5">
+                        <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">17:45 - 18:00</span>
+                        <h3 class="text-base md:text-lg font-bold text-slate-900">晚餐（精美便當或西點餐盒）・賦歸·回到花蓮車站</h3>
+                      </div>
+                      
+                      
+                    </div>
+                  </div>
               </div>
             </div>
-            <div class="relative sm:pl-11">
-              <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">3</div>
-              <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">Day 1 · 10:30 - 11:15</span>
-                  <h3 class="text-base md:text-lg font-bold text-slate-900">富里喵樂園（童趣造景漫步拍照）</h3>
-                </div>
-                <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834206601_146.webp" alt="富里喵樂園（童趣造景漫步拍照）" class="w-full aspect-[16/10] object-cover" /></div>
-                
-              </div>
-            </div>
-            <div class="relative sm:pl-11">
-              <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">4</div>
-              <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">Day 1 · 12:00 - 13:30</span>
-                  <h3 class="text-base md:text-lg font-bold text-slate-900">午餐：愛嬌姨茶餐廳（鹿野在地風味茶餐）</h3>
-                </div>
-                <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834441209_522.webp" alt="午餐：愛嬌姨茶餐廳（鹿野在地風味茶餐）" class="w-full aspect-[16/10] object-cover" /></div>
-                
-              </div>
-            </div>
-            <div class="relative sm:pl-11">
-              <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">5</div>
-              <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">Day 1 · 14:00 - 15:30</span>
-                  <h3 class="text-base md:text-lg font-bold text-slate-900">鹿野高台（登高遠眺縱谷開闊草原與山景）</h3>
-                </div>
-                <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834507715_942.webp" alt="鹿野高台（登高遠眺縱谷開闊草原與山景）" class="w-full aspect-[16/10] object-cover" /></div>
-                
-              </div>
-            </div>
-            <div class="relative sm:pl-11">
-              <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">6</div>
-              <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">Day 1 · 16:00 - 17:00</span>
-                  <h3 class="text-base md:text-lg font-bold text-slate-900">玉龍泉生態步道 ／ 二層坪水橋（秘境漫步與紅磚拱橋打卡）</h3>
-                </div>
-                <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834622506_559.webp" alt="玉龍泉生態步道 ／ 二層坪水橋（秘境漫步與紅磚拱橋打卡）" class="w-full aspect-[16/10] object-cover" /></div>
-                
-              </div>
-            </div>
-            <div class="relative sm:pl-11">
-              <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">7</div>
-              <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">Day 1 · 18:00 ～</span>
-                  <h3 class="text-base md:text-lg font-bold text-slate-900">入住五星「鹿鳴溫泉酒店」・享用飯店美食晚餐與美人湯設施</h3>
-                </div>
-                <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834660967_238.webp" alt="入住五星「鹿鳴溫泉酒店」・享用飯店美食晚餐與美人湯設施" class="w-full aspect-[16/10] object-cover" /></div>
-                
-              </div>
-            </div>
-            <div class="relative sm:pl-11">
-              <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">8</div>
-              <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">Day 2 · 06:30 ～</span>
-                  <h3 class="text-base md:text-lg font-bold text-slate-900">飯店內享用豐盛早餐・悠閒使用館內設施</h3>
-                </div>
-                
-                
-              </div>
-            </div>
-            <div class="relative sm:pl-11">
-              <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">9</div>
-              <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">Day 2 · 10:15 - 11:00</span>
-                  <h3 class="text-base md:text-lg font-bold text-slate-900">關山米國學校（體驗在地稻香與好米文化）</h3>
-                </div>
-                <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834875913_805.webp" alt="關山米國學校（體驗在地稻香與好米文化）" class="w-full aspect-[16/10] object-cover" /></div>
-                
-              </div>
-            </div>
-            <div class="relative sm:pl-11">
-              <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">10</div>
-              <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">Day 2 · 11:15 - 12:00</span>
-                  <h3 class="text-base md:text-lg font-bold text-slate-900">金色豐收館</h3>
-                </div>
-                <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834931089_167.webp" alt="金色豐收館" class="w-full aspect-[16/10] object-cover" /></div>
-                
-              </div>
-            </div>
-            <div class="relative sm:pl-11">
-              <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">11</div>
-              <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">Day 2 · 12:00 - 13:00</span>
-                  <h3 class="text-base md:text-lg font-bold text-slate-900">午餐：池上牧野牧場</h3>
-                </div>
-                
-                
-              </div>
-            </div>
-            <div class="relative sm:pl-11">
-              <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">12</div>
-              <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">Day 2 · 13:30 - 14:30</span>
-                  <h3 class="text-base md:text-lg font-bold text-slate-900">金城武樹 ／ 伯朗大道（漫遊池上翠綠稻浪）</h3>
-                </div>
-                <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795834992619_466.webp" alt="金城武樹 ／ 伯朗大道（漫遊池上翠綠稻浪）" class="w-full aspect-[16/10] object-cover" /></div>
-                
-              </div>
-            </div>
-            <div class="relative sm:pl-11">
-              <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">13</div>
-              <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">Day 2 · 14:45 - 15:30</span>
-                  <h3 class="text-base md:text-lg font-bold text-slate-900">池上原創豆包店（品嚐在地排隊香煎豆包）</h3>
-                </div>
-                
-                
-              </div>
-            </div>
-            <div class="relative sm:pl-11">
-              <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">14</div>
-              <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">Day 2 · 16:30 - 16:45</span>
-                  <h3 class="text-base md:text-lg font-bold text-slate-900">光復糖廠（回程短暫休憩）</h3>
-                </div>
-                <div class="rounded-xl overflow-hidden border border-slate-200/80 max-w-xl"><img src="../images/img_1795835063205_97.webp" alt="光復糖廠（回程短暫休憩）" class="w-full aspect-[16/10] object-cover" /></div>
-                
-              </div>
-            </div>
-            <div class="relative sm:pl-11">
-              <div class="hidden sm:flex absolute left-0 top-1.5 w-8 h-8 rounded-full bg-amber-500 text-white text-xs font-bold items-center justify-center shadow-sm">15</div>
-              <div class="bg-white rounded-2xl border border-slate-200/90 p-5 md:p-6 shadow-sm space-y-3.5">
-                <div class="flex flex-wrap items-center gap-2.5">
-                  <span class="px-3 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-xs font-bold">Day 2 · 17:45 - 18:00</span>
-                  <h3 class="text-base md:text-lg font-bold text-slate-900">晚餐（精美便當或西點餐盒）・賦歸·回到花蓮車站</h3>
-                </div>
-                
-                
-              </div>
-            </div>
+          
         </div>
       </section>
 
